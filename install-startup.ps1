@@ -11,7 +11,8 @@ $startup = [Environment]::GetFolderPath('Startup')
 
 $addons = @(
     @{ Name = 'zarfilm-addon'; Script = Join-Path $root 'zarfilm-addon\addon.py' },
-    @{ Name = 'free-source-addon'; Script = Join-Path $root 'free-source-addon\addon.py' }
+    @{ Name = 'free-source-addon'; Script = Join-Path $root 'free-source-addon\addon.py' },
+    @{ Name = 'web-source-addon'; Script = Join-Path $root 'web-source-addon\addon.py' }
 )
 
 foreach ($a in $addons) {

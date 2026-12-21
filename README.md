@@ -36,6 +36,17 @@ Notes
 * Persian subtitles that are burned in are shown as «زیرنویس فارسی», dubbed versions as «دوبله فارسی».
 * Endpoints: `/`, `/manifest.json`, `/stream/{type}/{id}.json`, `/v?u=...`, `/health`.
 
+## سورس وب (`web-source-addon`)
+
+1. `python web-source-addon/addon.py`
+2. In Stremio install `http://127.0.0.1:7101/manifest.json`.
+
+Notes
+
+* Needs the TMDB id, which Cinemeta provides as `moviedb_id`; series use the episode id `tt…:S:E`.
+* Playlists are rewritten on `/play` and segments relayed on `/seg` (content type sniffed: TS → `video/mp2t`, MP4 → `video/mp4`) — the upstream CDNs name TS segments `.jpg` / `.png`.
+* Providers seen: Astra (`stream-library`), Kumo (`uwu`), Orion (`moviebox`), Vega (`vidy`).
+
 ---
 
 ## Windows: start hidden at login
